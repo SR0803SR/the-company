@@ -3,6 +3,8 @@
 
  class User extends Database{
 
+ // store() used to register user.
+
  public function store($request){
   $first_name = $request['first_name'];
   $last_name = $request['last_name'];
@@ -52,7 +54,7 @@
     die('Username not found.');
   }
  }
-
+ // logout() used to clear the session and to redirect user to login.
  public function logout()
  {
   session_start();
